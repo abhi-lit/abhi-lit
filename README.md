@@ -81,6 +81,18 @@ const abhishek = {
 
 ---
 
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhi-lit/abhi-lit/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhi-lit/abhi-lit/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/abhi-lit/abhi-lit/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+  </picture>
+</p>
+
+---
+
 ## 🤝 Let's Connect
 
 Explore my work and follow my development journey on [GitHub](https://github.com/abhi-lit).
