@@ -30,7 +30,7 @@ const abhishek = {
 ## 🧠 Technologies & Interests
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,py,git,github,vscode&theme=dark&perline=9" alt="Web development and programming tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,git,github,vscode&theme=dark&perline=9" alt="Web development and programming tools" />
 </p>
 
 <div align="center">
@@ -38,7 +38,6 @@ const abhishek = {
 | Area | Technologies to explore |
 | :--- | :--- |
 | Web | HTML · CSS · JavaScript |
-| Interfaces | React · Next.js |
 | Data | Python · Sentiment Analysis |
 | Tools | Git · GitHub · VS Code |
 
